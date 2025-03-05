@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import { useState } from "react";
 
 import { Avatar, AvatarFallback } from "@radix-ui/react-avatar";
 import initials from "initials";
@@ -15,7 +15,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { salesData, overviewChartData } from "@/constants/dummy-data";
 
 export default function Page() {
-  const [selectedRange, setSelectedRange] = React.useState<DateRange | undefined>(undefined);
+  const [selectedRange, setSelectedRange] = useState<DateRange | undefined>(undefined);
   return (
     <div className="flex-col md:flex">
       <div className="flex-1 space-y-4">
